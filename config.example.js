@@ -1,0 +1,1 @@
+window.WEATHER_API_KEY ="a245837d89efab4a3c8d303a74ad5b72";

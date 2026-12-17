@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="bar">
+      <h1>Weather</h1>
+      <form class="search">
+        <input type="text" class="city-input" placeholder="Search for a city" autocomplete="off" aria-label="Search for a city">
+        <button type="submit" class="btn primary search-btn"><span>Search</span></button>
+        <button type="button" class="btn ghost locate"><span>Use my location</span></button>
+      </form>
+    </header>
+
+    <p class="msg" role="status"></p>
+
+    <main class="layout">
+      <section class="hero" id="hero"></section>
+      <aside class="pins">
+        <div class="pins-head">
+          <h2>Pinned cities</h2>
+          <span class="count"></span>
+        </div>
+        <ul id="pin-list"></ul>
+      </aside>
+    </main>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
